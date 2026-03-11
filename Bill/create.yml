@@ -10,13 +10,10 @@ http:
     type: json
     data: |-
       {
-        "userId":1,
-        "name":"aaasda",
-        "price":220.00,
-        "discount":30,
-        "point":20,
-        "status":"PENDING",
-        "type":"EARN"
+        "userId": 2,
+        "name": "aaasda",
+        "price": 34.00,
+        "redeemPoint": 0
       }
   auth: inherit
 

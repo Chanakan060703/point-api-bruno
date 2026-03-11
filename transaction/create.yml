@@ -10,10 +10,11 @@ http:
     type: json
     data: |-
       {
-        "userId":1,
+        "userId":2,
         "billId":1,
-        "point":50,
-        "status":"PENDING"
+        "point":30,
+        "status":"PENDING",
+        "type":"REDEEM"
       }
   auth: inherit
 

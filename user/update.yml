@@ -8,7 +8,7 @@ http:
   url: "{{api_repo}}/user/:id"
   params:
     - name: id
-      value: "1"
+      value: "2"
       type: path
   body:
     type: json
