@@ -1,0 +1,27 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{api_repo}}/bill"
+  body:
+    type: json
+    data: |-
+      {
+        "userId":1,
+        "name":"aaasda",
+        "price":220.00,
+        "discount":30,
+        "point":20,
+        "status":"PENDING",
+        "type":"EARN"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
